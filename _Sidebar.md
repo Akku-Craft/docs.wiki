@@ -1,22 +1,17 @@
 # Akku-Craft Documentation
 
 ### Project Overview
-* [Home](Home.md)
-* [Vision and Mission](Home.md#the-vision)
-* [Meet the Team](Home.md#the-team)
+* [Home](Home)
+* [Vision and Mission](Home#the-vision)
+* [Meet the Team](Home#the-team)
+
 
 ---
 
 ### Technical Modules
-* [Hardware Schematics](Schematics.md)
-    * [Repository Structure](Schematics.md#repository-structure)
-    * [Safety Protocols](Schematics.md#safety-warnings)
-* [Mechanical Design](Mechanical-Design.md)
-    * [Enclosure Concept](Mechanical-Design.md#the-enclosure-concept)
-    * [Assembly Specs](Mechanical-Design.md#design-specifications)
-* [Firmware Logic](Firmware-ArduinoBMS.md)
-    * [Software Architecture](Firmware-ArduinoBMS.md#software-architecture)
-    * [Configuration Guide](Firmware-ArduinoBMS.md#configuration)
+* [Hardware Schematics](Schematics)
+* [Mechanical Design](Mechanical-Design)
+* [Firmware Logic](Firmware-ArduinoBMS)
 
 ---
 
@@ -28,4 +23,4 @@
 ---
 
 ### Partners
-* [Re.Lion.Bat. (PreZero)](Home.md#partners)
+* [Re.Lion.Bat. (PreZero)](Home#partners)
