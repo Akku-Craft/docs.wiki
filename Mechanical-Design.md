@@ -5,7 +5,9 @@ The physical structure of Akku-Craft is what makes it "Modular". The housing is 
 ## The Enclosure Concept
 We use 3D-printable designs to allow for rapid iteration and local production. This aligns with our goal of decentralization — we don't need a factory to build Akku-Craft; we need a 3D printer and basic tools.
 
-![View of the 3D-printed enclosure](./assets/mechanical-view.png)
+![View of the 3D-printed enclosure](assets/3d-model.png)
+
+<sub>This is not always the newest version. Please check the `3d-models` repository for the latest files.</sub>
 
 ## Design Specifications
 The models are optimized for FDM printing. We recommend using materials with high thermal resistance, such as PETG, ASA, or ABS, especially if the battery is expected to work under high loads. But PLA works fine for prototyping.

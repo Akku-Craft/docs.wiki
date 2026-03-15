@@ -11,7 +11,9 @@ Our circuits are not just about connecting batteries. Each module is designed to
 | Balancing | Active or passive balancing circuits to ensure cell longevity. |
 | Protection | Integrated fuses and MOSFET-based disconnects. |
 
-![Main PCB Schematic Diagram](./assets/pcb-schematic-top.png)
+![Main PCB Schematic Diagram](assets/schaltplan.png)
+
+<sub>This is not always the newest version. Please check the `schematics` repository for the latest files.</sub>
 
 ## Repository Structure
 The hardware files are hosted in the `schematics` repository. We use industry-standard tools to ensure that anyone can audit or improve our designs.
