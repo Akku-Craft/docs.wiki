@@ -1,1 +1,0 @@
-*Damit unsere Zukunft modular bleibt.*
